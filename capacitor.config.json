@@ -1,9 +1,0 @@
-{
-  "appId": "com.atoie.app",
-  "appName": "ATOIE",
-  "webDir": "www",
-  "server": {
-    "url": "https://atoie.com",
-    "cleartext": false
-  }
-}
